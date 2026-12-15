@@ -4,10 +4,10 @@ GO
 INSERT INTO KHACH_HANG
     (HoTen, SDT, DiemTichLuy, HangTV)
 VALUES
-    (N'Nguyễn Văn An', '0901234567', 120, N'Trung'),
-    (N'Trần Thị Bình', '0912345678', 350, N'Cao'),
-    (N'Lê Minh Hoàng', '0923456789', 50, N'Thấp'),
-    (N'Phạm Thu Hà', '0934567890', 600, N'Vua');
+    (N'Nguyễn Văn A', '0901234567', 120, N'Trung'),
+    (N'Trần Thị B', '0912345678', 350, N'Cao'),
+    (N'Lê Minh C', '0923456789', 50, N'Thấp'),
+    (N'Phạm Thu D', '0934567890', 600, N'Vua');
 GO
 
 INSERT INTO NHAN_VIEN
